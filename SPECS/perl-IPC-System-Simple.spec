@@ -7,7 +7,7 @@
 
 Name:		perl-IPC-System-Simple
 Version:	1.25
-Release:	17%{?dist}
+Release:	18%{?dist}
 License:	GPL+ or Artistic
 Summary:	Run commands simply, with detailed diagnostics
 URL:		http://search.cpan.org/dist/IPC-System-Simple
@@ -106,6 +106,9 @@ make test \
 %{_mandir}/man3/IPC::System::Simple.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.25-18
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Feb 08 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.25-17
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
